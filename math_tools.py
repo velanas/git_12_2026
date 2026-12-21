@@ -5,7 +5,6 @@ def add(a,b):
 def multiply(a,b):
     return a * b
 
-#hajar's modification
 def subtract(a,b):
     return a - b
 
