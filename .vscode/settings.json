@@ -1,0 +1,5 @@
+{
+    "terminal.integrated.env.windows": {
+        "PATH": "C:\\Users\\haminialaoui\\AppData\\Local\\Programs\\Python\\Python315;C:\\Users\\haminialaoui\\AppData\\Local\\Programs\\Python\\Python315\\Scripts;${env:PATH}"
+    }
+}
