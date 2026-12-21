@@ -17,3 +17,13 @@ def factorial(n):
 def add_complex(z1, z2):
     return z1 + z2
 
+def subtract_complex(z1, z2):
+    return z1 - z2
+
+def multiply_complex(z1, z2):
+    return z1 * z2
+
+def divide_complex(z1, z2):
+    if z2 == 0:
+        raise ValueError("Cannot divide by zero")
+    return z1 / z2
