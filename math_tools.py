@@ -118,3 +118,32 @@ def is_equal_complex(z1: complex, z2: complex, tol: float = 1e-9) -> bool:
 "comment: I have added some complex number operations to the math_tools.py file. These functions include addition, subtraction, multiplication, division, conjugate, modulus, argument, polar conversion, rectangular conversion, power, square root, exponential, logarithm, and equality check for complex numbers."
 
 "end of comment"
+
+def complex_operations():
+    z1 = complex(3, 4)  # 3 + 4j
+    z2 = complex(1, -2) # 1 - 2j
+
+    print("z1:", z1)
+    print("z2:", z2)
+    print("Addition:", add_complex(z1, z2))
+    print("Subtraction:", subtract_complex(z1, z2))
+    print("Multiplication:", multiply_complex(z1, z2))
+    print("Division:", divide_complex(z1, z2))
+    print("Conjugate of z1:", conjugate_complex(z1))
+    print("Modulus of z1:", modulus_complex(z1))
+    print("Argument of z1:", argument_complex(z1))
+    print("Polar form of z1:", polar_complex(z1))
+    r, phi = polar_complex(z1)
+    print("Rectangular form from polar (r, phi):", rect_complex(r, phi))
+    print("z1 raised to power 2:", power_complex(z1, 2))
+    print("Square root of z1:", sqrt_complex(z1))
+    print("Exponential of z1:", exp_complex(z1))
+    print("Natural logarithm of z1:", log_complex(z1))
+    print("Are z1 and z2 approximately equal?", is_equal_complex(z1, z2))
+
+def main():
+    complex_operations()
+
+if __name__ == "__main__":
+    main()
+
