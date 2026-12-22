@@ -2,9 +2,14 @@
 def add(a,b):
     return a + b
 
+
+def subtract(a,b):
+    return a - b    
+
 def multiply(a,b):
     return a * b
 
+#hajar's modification
 def subtract(a,b):
     return a - b
 
@@ -109,3 +114,7 @@ def log_complex(z: complex, base: complex | float = cmath.e) -> complex:
 def is_equal_complex(z1: complex, z2: complex, tol: float = 1e-9) -> bool:
     """Checks if two complex numbers are approximately equal."""
     return cmath.isclose(z1, z2, rel_tol=tol, abs_tol=tol)
+
+"comment: I have added some complex number operations to the math_tools.py file. These functions include addition, subtraction, multiplication, division, conjugate, modulus, argument, polar conversion, rectangular conversion, power, square root, exponential, logarithm, and equality check for complex numbers."
+
+"end of comment"
