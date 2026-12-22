@@ -73,7 +73,9 @@ def log_complex(z: complex, base: complex | float = cmath.e) -> complex:
 
 def is_equal_complex(z1: complex, z2: complex, tol: float = 1e-9) -> bool:
     """Checks if two complex numbers are approximately equal."""
-    return cmath.isclose(z1, z2, rel_tol=tol, abs_tol=tol)def conjugate_complex(z: complex) -> complex:
+    return cmath.isclose(z1, z2, rel_tol=tol, abs_tol=tol)
+    
+def conjugate_complex(z: complex) -> complex:
     """Returns the complex conjugate (flips the sign of the imaginary part)."""
     return z.conjugate()
 

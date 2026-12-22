@@ -1,10 +1,4 @@
 {
-<<<<<<< HEAD
+
     "python-envs.defaultEnvManager": "ms-python.python:system"
 }
-=======
-    "terminal.integrated.env.windows": {
-        "PATH": "C:\\Users\\haminialaoui\\AppData\\Local\\Programs\\Python\\Python315;C:\\Users\\haminialaoui\\AppData\\Local\\Programs\\Python\\Python315\\Scripts;${env:PATH}"
-    }
-}
->>>>>>> 321f46559aa1c0ff3211130137188735bc1bf190
